@@ -1,8 +1,8 @@
 export default {
   global: {
-    Name: 'Administración y publicación de tu proyecto web',
+    Name: 'Administración y publicación del proyecto web',
     Description:
-      'El componente Administración y publicación de tu proyecto web desarrolla competencias técnicas y operativas orientadas a la gestión de contenidos, el diseño de la experiencia visual y el despliegue de sitios web mediante la plataforma WordPress. Asimismo, promueve el uso eficiente de herramientas de publicación dinámica, la ampliación de funcionalidades a través de <i>plugins</i> y la aplicación rigurosa de protocolos de seguridad, respaldo y migración. De este modo, permite transformar una estructura básica en un ecosistema digital interactivo, publicado exitosamente en la nube.',
+      'El componente Administración y publicación del proyecto web desarrolla competencias técnicas y operativas orientadas a la gestión de contenidos, el diseño de la experiencia visual y el despliegue de sitios web mediante la plataforma WordPress. Asimismo, promueve el uso eficiente de herramientas de publicación dinámica, la ampliación de funcionalidades a través de plugins y la aplicación rigurosa de protocolos de seguridad, respaldo y migración. De este modo, permite transformar una estructura básica en un ecosistema digital interactivo, publicado exitosamente en la nube.',
     imagenBannerPrincipal: require('@/assets/curso/portada/banner-principal.png'),
     fondoBannerPrincipal: require('@/assets/curso/portada/fondo-banner-principal.png'),
     imagenesDecorativasBanner: [
@@ -260,28 +260,23 @@ export default {
   referencias: [
     {
       referencia:
-        'Cabello, J. (2021). *WordPress 100 % práctico: aprende a crear sitios web y tiendas online desde cero*. Marcombo.',
-      link: '',
+        'Cabello, J. (2021). WordPress 100 % práctico: aprende a crear sitios web y tiendas online desde cero. Marcombo.',
     },
     {
       referencia:
-        'Consorcio World Wide Web (W3C). (2023). *Pautas de Accesibilidad para el Contenido Web (WCAG) 2.2*. W3C Recommendation. Recuperado de la biblioteca oficial del W3C.',
-      link: '',
+        'Consorcio World Wide Web (W3C). (2023). Pautas de Accesibilidad para el Contenido Web (WCAG) 2.2. W3C Recommendation. Recuperado de la biblioteca oficial del W3C.',
     },
     {
       referencia:
-        'Fundación WordPress. (2024). *Documentación oficial, manual de administración y desarrollo de extensiones*. Codex y Developer Handbook. Recuperado de WordPress.org.',
-      link: '',
+        'Fundación WordPress. (2024). Documentación oficial, manual de administración y desarrollo de extensiones. Codex y Developer Handbook. Recuperado de WordPress.org.',
     },
     {
       referencia:
-        'García, L. M. (2022). *Diseño de interfaces web y experiencia de usuario en entornos formativos digitales*. Síntesis.',
-      link: '',
+        'García, L. M. (2022). Diseño de interfaces web y experiencia de usuario en entornos formativos digitales. Editorial Síntesis.',
     },
     {
       referencia:
-        'Williams, B., Damstra, D., & Stern, H. (2021). *Desarrollo profesional con WordPress: Diseño, arquitectura y despliegue de plataformas* (4.ª ed.). John Wiley & Sons.',
-      link: '',
+        'Williams, B., Damstra, D., & Stern, H. (2021). Desarrollo profesional con WordPress: Diseño, arquitectura y despliegue de plataformas (4.ª ed.). John Wiley & Sons.',
     },
   ],
   creditos: [
@@ -291,7 +286,7 @@ export default {
         {
           nombre: 'Claudia Johanna Gómez Pérez',
           cargo:
-            'Profesional G06. Responsable del ecosistema Virtual de Recursos Educativos Digitales',
+            'Profesional G06. Responsable Ecosistema Virtual de Recursos Educativos Digitales',
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {

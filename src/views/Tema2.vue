@@ -48,7 +48,7 @@
     #t_2_2.titulo-segundo.mb-5(data-aos="zoom-in-left")
       h2 2.2. Procedimientos de instalación y activación
 
-    p La gestión de estos módulos se centraliza en el submenú #[em “Plugins”], ubicado dentro del panel de administración de WordPress. Es importante tener en cuenta que esta capacidad de expansión técnica es una característica propia de la versión autoalojada (WordPress.org); en contraste, la versión comercial en sus planes básicos (WordPress.com) presenta restricciones para la instalación de #[em plugins] externos, limitando las posibilidades de personalización del sitio web.
+    p La gestión de estos módulos se centraliza en el submenú «#[em Plugins]», ubicado dentro del panel de administración de WordPress. Es importante tener en cuenta que, en la versión autoalojada (WordPress.org), la instalación y gestión de #[em plugins] depende de las características del servicio de alojamiento. Por su parte, en la plataforma comercial WordPress.com, esta funcionalidad está disponible en todos los planes de pago (Personal, Premium, Business y Commerce). La restricción se aplica únicamente al plan gratuito, que no permite instalar #[em plugins] externos.
     .row.justify-content-center.align-items-center.mb-3(data-aos="zoom-in-left")
       .col-lg-8
         p El proceso para incorporar nuevas herramientas a la plataforma contempla tres metodologías principales, cuya elección depende del origen del #[em software] y de las condiciones técnicas del servidor:

@@ -58,11 +58,10 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con la naturaleza cronológica y taxonómica de las entradas en WordPress.',
+            '¡Muy bien! Ha identificado que las entradas de WordPress son contenidos cronológicos que pueden organizarse mediante categorías y etiquetas.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con la naturaleza y edición de las entradas dinámicas.',
+            'Revise la explicación sobre las entradas de WordPress y su organización mediante categorías y etiquetas para reconocer sus características.',
         },
-
         {
           id: 2,
           texto:
@@ -96,11 +95,10 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con el editor de bloques Gutenberg como entorno modular de maquetación.',
+            '¡Muy bien! Ha reconocido que Gutenberg permite construir contenidos mediante bloques independientes y modulares.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con la edición de entradas mediante el editor Gutenberg.',
+            'Repase el uso del editor Gutenberg y la función de los bloques para construir y organizar contenidos en WordPress.',
         },
-
         {
           id: 3,
           texto:
@@ -134,15 +132,14 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con la programación automática de publicaciones en WordPress.',
+            '¡Muy bien! Ha identificado que la programación permite publicar una entrada automáticamente en la fecha y hora definidas.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con el flujo de trabajo en la administración de entradas.',
+            'Revise cómo se programan las publicaciones y cómo esta función facilita la administración de entradas en WordPress.',
         },
-
         {
           id: 4,
           texto:
-            '¿Para qué resulta especialmente útil la herramienta de Edición rápida en WordPress?',
+            '¿Para qué resulta especialmente útil la herramienta de edición rápida en WordPress?',
           imagen: require('@/assets/actividad/imagen4.png'),
           barajarRespuestas: true,
           opciones: [
@@ -171,9 +168,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con la Edición rápida como recurso de eficiencia administrativa.',
+            '¡Muy bien! Ha reconocido que la edición rápida permite modificar datos básicos de una entrada sin abrir el editor completo.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con las acciones de gestión eficiente sobre entradas.',
+            'Repase las opciones de edición rápida y su utilidad para gestionar entradas de manera eficiente.',
         },
         {
           id: 5,
@@ -195,8 +192,7 @@ export default {
             },
             {
               id: 'c',
-              texto:
-                'Impedir que la imagen sea visible en el <i>Front End</i>.',
+              texto: 'Impedir que la imagen sea visible en el front end.',
               esCorrecta: false,
             },
             {
@@ -206,9 +202,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con la accesibilidad y los metadatos en la biblioteca de medios.',
+            '¡Muy bien! Ha comprendido que el texto alternativo favorece la accesibilidad y aporta contexto a los motores de búsqueda.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con la gestión integral de medios y el diligenciamiento de metadatos.',
+            'Revise la función del texto alternativo y su importancia para la accesibilidad y la gestión de imágenes en WordPress.',
         },
         {
           id: 6,
@@ -243,9 +239,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con la moderación preventiva de comentarios en WordPress.',
+            '¡Muy bien! Ha identificado que la aprobación manual del primer comentario ayuda a moderar la participación y reducir el spam.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con la administración de comentarios y la mitigación del spam.',
+            'Repase las opciones de moderación de comentarios y las medidas que permiten reducir el spam en WordPress.',
         },
         {
           id: 7,
@@ -263,7 +259,7 @@ export default {
             {
               id: 'b',
               texto:
-                'Un complemento de <i>software</i> que añade o modifica funcionalidades del sitio sin alterar el núcleo del CMS.',
+                'Un complemento de software que añade o modifica funcionalidades del sitio sin alterar el núcleo del CMS.',
               esCorrecta: true,
             },
             {
@@ -275,19 +271,19 @@ export default {
             {
               id: 'd',
               texto:
-                'Una plantilla visual que controla tipografías y colores del <i>Front End</i>.',
+                'Una plantilla visual que controla tipografías y colores del front end.',
               esCorrecta: false,
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con los <i>plugins</i> como arquitectura modular de expansión funcional.',
+            '¡Muy bien! Ha reconocido que un plugin amplía o modifica las funcionalidades de un sitio sin alterar el núcleo de WordPress.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con la fundamentación técnica de los <i>plugins</i>.',
+            'Revise qué es un plugin y cómo permite incorporar funcionalidades adicionales a un sitio creado con WordPress.',
         },
         {
           id: 8,
           texto:
-            'Después de instalar un <i>plugin</i> en WordPress, ¿qué acción permite que comience a funcionar dentro del sitio?',
+            'Después de instalar un plugin en WordPress, ¿qué acción permite que comience a funcionar dentro del sitio?',
           imagen: require('@/assets/actividad/imagen8.png'),
           barajarRespuestas: true,
           opciones: [
@@ -308,14 +304,14 @@ export default {
             },
             {
               id: 'd',
-              texto: 'Convertirlo en <i>widget</i> desde el personalizador.',
+              texto: 'Convertirlo en widget desde el personalizador.',
               esCorrecta: false,
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con la diferencia entre instalar y activar un <i>plugin</i>.',
+            '¡Muy bien! Ha distinguido entre instalar y activar un plugin, y ha identificado que debe activarlo desde el panel correspondiente.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procedimientos de instalación y activación de plugins.',
+            'Repase el procedimiento para instalar y activar plugins, pues son acciones diferentes dentro de la administración de WordPress.',
         },
         {
           id: 9,
@@ -350,45 +346,47 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con los criterios de selección responsable de <i>plugins</i>.',
+            '¡Muy bien! Ha identificado que un plugin sin actualizaciones recientes puede representar un riesgo de seguridad y compatibilidad.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con la evaluación de usabilidad, seguridad y vigencia de <i>plugins</i>.',
+            'Revise los criterios para seleccionar plugins y compruebe la importancia de evaluar su vigencia, seguridad y compatibilidad.',
         },
         {
           id: 10,
           texto:
-            '¿Cuál es el propósito principal de compilar una base de datos a formato .accde?',
+            '¿Qué funcionalidad incorpora WooCommerce a un sitio creado con WordPress?',
           imagen: require('@/assets/actividad/imagen10.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Un <i>widget</i> exclusivo para el pie de página.',
-              esCorrecta: false,
+              texto:
+                'Permite administrar productos, inventario y pedidos para crear una tienda en línea.',
+              esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Una copia de seguridad incremental del servidor.',
+              texto:
+                'Sustituye el sistema de gestión de contenidos y elimina el panel de administración.',
               esCorrecta: false,
             },
             {
               id: 'c',
               texto:
-                'Un <i>plugin</i> robusto de comercio electrónico, como WooCommerce.',
-              esCorrecta: true,
+                'Convierte automáticamente las entradas en copias de seguridad.',
+              esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Una entrada programada con categorías de productos.',
+              texto:
+                'Administra las cuentas de correo electrónico del servidor.',
               esCorrecta: false,
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con la selección de <i>plugins</i> según necesidades funcionales del proyecto.',
+            '¡Muy bien! Ha reconocido que WooCommerce permite incorporar funciones de comercio electrónico a un sitio WordPress.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los casos de uso reales de los <i>plugins</i> en WordPress.',
+            'Repase las funcionalidades de WooCommerce y su uso para administrar una tienda en línea desde WordPress.',
         },
-
         {
           id: 11,
           texto: '¿Cuál es la función principal de un tema en WordPress?',
@@ -419,9 +417,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con el papel del tema en la experiencia visual del sitio web.',
+            '¡Muy bien! Ha identificado que el tema define la apariencia visual y la disposición de la interfaz pública del sitio.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con la selección, instalación y configuración de temas.',
+            'Revise la función de los temas y su relación con la apariencia y la estructura visual de un sitio WordPress.',
         },
         {
           id: 12,
@@ -456,15 +454,14 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con la accesibilidad y responsividad en la selección de temas.',
+            '¡Muy bien! Ha reconocido la importancia de seleccionar un tema accesible, responsivo y compatible con tecnologías de asistencia.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los criterios de accesibilidad en la experiencia visual.',
+            'Repase los criterios de accesibilidad y diseño responsivo que deben considerarse al seleccionar un tema.',
         },
-
         {
           id: 13,
           texto:
-            '¿Qué ventaja ofrece el Personalizador de WordPress durante el proceso de diseño de la interfaz?',
+            '¿Qué ventaja ofrece el personalizador de WordPress durante el proceso de diseño de la interfaz?',
           imagen: require('@/assets/actividad/imagen3.png'),
           barajarRespuestas: true,
           opciones: [
@@ -483,7 +480,7 @@ export default {
             {
               id: 'c',
               texto:
-                'Sustituye la biblioteca de medios por una vista previa del <i>Front End</i>.',
+                'Sustituye la biblioteca de medios por una vista previa del frontend.',
               esCorrecta: false,
             },
             {
@@ -494,21 +491,20 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con el Personalizador como entorno seguro de previsualización.',
+            '¡Muy bien! Ha identificado que el personalizador permite previsualizar los cambios de diseño antes de publicarlos.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con la personalización avanzada de la interfaz en WordPress.',
+            'Revise las herramientas de personalización de WordPress y la utilidad de previsualizar los cambios antes de hacerlos públicos.',
         },
         {
           id: 14,
           texto:
-            '¿Para qué se utilizan principalmente los <i>widgets</i> en la diagramación de un sitio WordPress?',
+            '¿Para qué se utilizan principalmente los widgets en la diagramación de un sitio WordPress?',
           imagen: require('@/assets/actividad/imagen4.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto:
-                'Para editar el archivo wp-config.php desde el <i>Front End</i>.',
+              texto: 'Para editar el archivo wp-config.php desde el frontend.',
               esCorrecta: false,
             },
             {
@@ -531,9 +527,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con los <i>widgets</i> como elementos modulares de estructuración visual.',
+            '¡Muy bien! Ha reconocido que los widgets permiten incorporar elementos funcionales o informativos en áreas específicas del sitio.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con la diagramación mediante <i>widgets</i> y elementos modulares.',
+            'Repase la función de los widgets y su uso para organizar elementos en las barras laterales y el pie de página.',
         },
         {
           id: 15,
@@ -566,14 +562,14 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con la preservación integral de la información en WordPress.',
+            '¡Muy bien! Ha identificado que un respaldo integral debe incluir la base de datos y los archivos del servidor, incluida la carpeta de medios.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con las estrategias de respaldo del ecosistema digital.',
+            'Revise qué elementos deben incluirse en una copia de seguridad para conservar la información y los recursos de un sitio WordPress.',
         },
         {
           id: 16,
           texto:
-            '¿Qué tipo de archivo genera la herramienta nativa Exportar de WordPress para transferir contenidos? ',
+            '¿Qué tipo de archivo genera la herramienta nativa Exportar de WordPress para transferir contenidos?',
           imagen: require('@/assets/actividad/imagen6.png'),
           barajarRespuestas: true,
           opciones: [
@@ -599,9 +595,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con la exportación nativa de contenidos en WordPress.',
+            '¡Muy bien! Ha reconocido que la herramienta de exportación de WordPress genera archivos en formato XML/WXR para transferir contenidos.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de exportación e importación de datos.',
+            'Repase el proceso de exportación de contenidos en WordPress y el formato de archivo que utiliza esta herramienta.',
         },
         {
           id: 17,
@@ -635,9 +631,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con la importación automatizada de contenidos y recursos asociados.',
+            '¡Muy bien! Ha identificado que la importación permite reconstruir entradas y recuperar imágenes adjuntas desde el servidor de origen.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con las herramientas nativas de importación en WordPress.',
+            'Revise las funciones de la herramienta de importación y las opciones para recuperar contenidos y archivos adjuntos.',
         },
         {
           id: 18,
@@ -672,9 +668,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con la sustitución de URL durante la publicación en servidores remotos.',
+            '¡Muy bien! Ha reconocido que, al migrar un sitio, es necesario actualizar las URL del entorno local para que correspondan al nuevo dominio.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con las pruebas y publicación del sitio desde localhost a la nube.',
+            'Repase los pasos de migración de un sitio WordPress y la actualización de las URL al trasladarlo a un servidor remoto.',
         },
         {
           id: 19,
@@ -705,9 +701,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con la sincronización de credenciales en el archivo de configuración principal.',
+            '¡Muy bien! Ha identificado que el archivo wp-config.php contiene los datos de configuración necesarios para conectar WordPress con la base de datos.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con la configuración técnica del sitio durante la migración.',
+            'Revise la configuración de WordPress y la función del archivo wp-config.php durante la conexión con la base de datos remota.',
         },
         {
           id: 20,
@@ -738,9 +734,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con la transferencia segura de archivos hacia el servidor remoto.',
+            '¡Muy bien! Ha reconocido que SFTP permite transferir archivos de manera segura al servidor remoto.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con la publicación web y la transferencia de archivos al hosting.',
+            'Repase los protocolos de transferencia de archivos y las características de SFTP para publicar un sitio en un servidor remoto.',
         },
       ],
       mensaje_final_aprobado:

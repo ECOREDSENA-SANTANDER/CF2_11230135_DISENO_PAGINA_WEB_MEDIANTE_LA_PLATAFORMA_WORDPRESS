@@ -25,7 +25,7 @@
         figure
           .video
             iframe(width="560" height="315" src="https://www.youtube.com/embed/giDW95Zj7gM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
-        figcaption Video. Administración y publicación de tu proyecto web
+        figcaption Video. Administración y publicación del proyecto web
 
 </template>
 

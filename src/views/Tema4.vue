@@ -93,8 +93,8 @@
       h5 Figura 2.
       span Proceso de exportación e importación de datos en Wordpress
     .row.justify-content-center.align-items-center.mb-3(data-aos="zoom-in-left")
-      .col-lg-10
-        img(src='@/assets/curso/Tema4/FIG2.svg', alt='Diagrama del proceso de exportación e importación de datos en WordPress. Muestra dos fases: la exportación desde un sitio de origen (seleccionando contenido para generar un archivo XML/WXR) y la importación en un sitio de destino (cargando el archivo para reconstruir automáticamente las entradas y sus imágenes). Incluye un caso práctico de migración de 500 artículos hacia un nuevo diseño.')
+      .col-lg-12
+        img(src='@/assets/curso/Tema4/FIG2.svg', alt='Proceso de exportación e importación de contenidos en WordPress mediante archivo XML, con pasos para migrar un sitio web y reducir el tiempo de trabajo.')
 
 
     separador
